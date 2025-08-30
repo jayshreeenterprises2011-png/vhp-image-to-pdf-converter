@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Image to PDF Converter</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="container">
+    <h1>🖼️ Image to PDF Converter</h1>
+
+    <div class="upload-area" id="upload-area">
+      <p>Drag & Drop Images or <input type="file" id="file-input" multiple accept="image/*" /></p>
+    </div>
+
+    <div class="options">
+      <label>Page Size:
+        <select id="page-size">
+          <option value="a4">A4</option>
+          <option value="letter">Letter</option>
+        </select>
+      </label>
+      <label>Orientation:
+        <select id="orientation">
+          <option value="portrait">Portrait</option>
+          <option value="landscape">Landscape</option>
+        </select>
+      </label>
+      <label>Add Border:
+        <input type="checkbox" id="add-border" />
+      </label>
+    </div>
+
+    <div class="preview" id="preview"></div>
+
+    <button id="convert-btn">Convert to PDF</button>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
